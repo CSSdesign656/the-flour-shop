@@ -1,0 +1,245 @@
+/* General styling */
+
+body {
+    margin: 0;
+    background-color: #FFF8F0;
+    color: #5C4033;
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
+
+h1 {
+    font-family: Georgia, serif;
+    font-size: 48px;
+}
+
+h2 {
+    font-family: Georgia, serif;
+    font-size: 32px;
+}
+
+p {
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+/* Navigation bar */
+
+nav {
+    background-color: #5C4033;
+    padding: 20px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+}
+
+nav a:hover {
+    color: #E8D5C0;
+}
+
+/* Welcome section */
+
+.hero {
+    background-image: linear-gradient(
+        rgba(0, 0, 0, 0.45),
+        rgba(0, 0, 0, 0.45)
+    ), url("bakerywebsite.jpg");
+
+    background-size: cover;
+    background-position: center;
+    padding: 140px 20px;
+    color: white;
+}
+
+/* Button */
+
+.button {
+    display: inline-block;
+    background-color: #5C4033;
+    color: white;
+    padding: 14px 28px;
+    border-radius: 8px;
+    text-decoration: none;
+    margin-top: 15px;
+}
+
+.button:hover {
+    background-color: #805C49;
+}
+
+/* Other sections */
+
+#menu, #about, #contact {
+    padding: 40px 20px;
+}
+
+#about {
+    background-color: #E8D5C0;
+}
+
+/* Smooth scrolling */
+
+html {
+    scroll-behavior: smooth;
+}
+/* Product card layout */
+
+.menu-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin-top: 30px;
+}
+
+/* Individual product cards */
+
+.menu-card {
+    background-color: white;
+    width: 250px;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s;
+}
+
+.menu-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.menu-card h3 {
+    font-family: Georgia, serif;
+    font-size: 22px;
+}
+
+.menu-card p {
+    font-size: 15px;
+}
+
+.menu-card .price {
+    font-size: 20px;
+    font-weight: bold;
+}
+
+/* Hover animation */
+
+.menu-card:hover {
+    transform: translateY(-8px);
+}
+/* Mobile layout */
+
+@media (max-width: 768px) {
+
+    h1 {
+        font-size: 32px;
+    }
+
+    h2 {
+        font-size: 26px;
+    }
+
+    .hero {
+        padding: 80px 15px;
+    }
+
+    .menu-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .menu-card {
+        width: 80%;
+        max-width: 350px;
+    }
+
+    nav a {
+        margin: 8px;
+        font-size: 14px;
+    }
+}
+#special-button {
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+    margin-top: 30px;
+}
+
+#special-message {
+    font-weight: bold;
+    color: #5C4033;
+}
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    font-family: Georgia, serif;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+section {
+    scroll-margin-top: 100px;
+}
+
+@media (max-width: 768px) {
+    nav {
+        justify-content: center;
+        gap: 15px;
+    }
+}
+.about-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+    max-width: 1000px;
+    margin: auto;
+    padding: 20px;
+}
+
+.about-container img {
+    width: 45%;
+    border-radius: 15px;
+}
+
+.about-text {
+    flex: 1;
+    text-align: left;
+}
+
+@media (max-width: 768px) {
+
+    .about-container {
+        flex-direction: column;
+    }
+
+    .about-container img {
+        width: 100%;
+    }
+
+    .about-text {
+        text-align: center;
+    }
+}
+footer {
+    background-color: #5C4033;
+    color: white;
+    padding: 35px 20px;
+}
+
+footer p {
+    font-size: 14px;
+}
